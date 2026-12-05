@@ -1,0 +1,19 @@
+# invite-code-commerce-onboarding
+
+> A typed Python service for invite-gated commerce community signup.
+
+## What this repository proves
+
+User outcome: A focused invite decision with a typed external user-creation boundary.
+Use case: gated commerce signup
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.user.create`
+
+Infrai capabilities used: auth.user.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_onboarding_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
